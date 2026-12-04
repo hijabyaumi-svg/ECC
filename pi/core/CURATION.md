@@ -1,6 +1,6 @@
 # Curation
 
-pi/core includes 138 of 328 skills and 24 of 99 commands from the root of ECC.
+pi/core includes 138 of 334 skills and 24 of 99 commands from the root of ECC.
 Everything excluded is listed here with its reason.
 
 ## Rules
@@ -209,6 +209,12 @@ Exclude anything that:
 | `issue-review` | Requires authenticated GitHub reads and optional remote issue mutations through gh; outside the offline core profile. |
 | `leanrea` | specialized local binary reverse-engineering workflow |
 | `platform-factory` | optional third-party OCI and microVM operator workflow |
+| `ad-creative-testing` | paid ads/marketing |
+| `customer-voice-mining` | marketing research |
+| `programmatic-seo` | SEO/marketing |
+| `seo-content-brief` | SEO/marketing |
+| `ugc-creator-brief` | UGC/marketing |
+| `ugc-video-scripts` | UGC/marketing |
 
 ## Excluded commands
 

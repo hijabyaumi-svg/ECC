@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 328,
-    "withTriggers": 43
+    "skills": 334,
+    "withTriggers": 49
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,9 +10,18 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "e1ae66afd0ca1437da7cb799d413a74a8f5171f285074c9de8bbe2630dc02265",
+  "registryDigest": "f176d744fc63c4e6897667f7d22cb53b91d461022899c3621c148e8f8d1a99cf",
   "schemaVersion": 1,
   "triggers": {
+    "skill:ad-creative-testing": [
+      "ad creative testing",
+      "test ad hooks",
+      "meta ads creative test",
+      "creative fatigue",
+      "hook rate hold rate",
+      "scale or kill ads",
+      "ad naming convention"
+    ],
     "skill:agent-runtime-gateway-smoke-test": [
       "test local agent gateway",
       "remote sandbox callback smoke test",
@@ -94,6 +103,14 @@
       "cache file processing",
       "content addressed cache",
       "sha256 hash cache"
+    ],
+    "skill:customer-voice-mining": [
+      "voice of customer research",
+      "review mining",
+      "customer language for copy",
+      "mine support tickets for objections",
+      "competitor review analysis",
+      "messaging angles from reviews"
     ],
     "skill:database-migrations": [
       "zero downtime migration",
@@ -251,6 +268,15 @@
       "node postgres",
       "query planner"
     ],
+    "skill:programmatic-seo": [
+      "programmatic seo",
+      "location landing pages at scale",
+      "integration pages seo",
+      "generate pages from database",
+      "alternatives comparison pages",
+      "doorway page risk",
+      "thin content audit"
+    ],
     "skill:python-patterns": [
       "pythonic code",
       "pep 8",
@@ -329,6 +355,15 @@
       "hook configuration audit",
       "settings json security"
     ],
+    "skill:seo-content-brief": [
+      "seo content brief",
+      "seo article outline",
+      "search intent analysis",
+      "topic cluster plan",
+      "content refresh for rankings",
+      "serp analysis",
+      "brief writers for seo"
+    ],
     "skill:short-video-distribution": [
       "publish video to tiktok youtube reels",
       "cross-post short video",
@@ -358,6 +393,34 @@
       "bounded concurrency mapper",
       "module boundary exports"
     ],
+    "skill:ugc-creator-brief": [
+      "ugc creator brief",
+      "brief ugc creators",
+      "ugc usage rights",
+      "whitelisting spark ads",
+      "influencer product seeding",
+      "ugc program setup",
+      "paid partnership disclosure"
+    ],
+    "skill:ugc-video-scripts": [
+      "ugc ad script",
+      "tiktok ad script",
+      "reels script",
+      "hook ideas for video ad",
+      "testimonial video script",
+      "unboxing video concept",
+      "short form ad hooks"
+    ],
+    "skill:ui-canvas": [
+      "preview the component before committing",
+      "show me a mockup in the browser",
+      "ui canvas",
+      "let me resize and move elements myself",
+      "edit the mockup by hand then build it",
+      "check the design on mobile and desktop",
+      "approve the ui before you implement it",
+      "lovable style visual editing"
+    ],
     "skill:verification-loop": [
       "pre pr checks",
       "verification report",
@@ -376,17 +439,7 @@
       "yoruba bilingual ui",
       "test yoruba character preservation",
       "yoruba accents not rendering"
-    ],
-    "skill:ui-canvas": [
-      "preview the component before committing",
-      "show me a mockup in the browser",
-      "ui canvas",
-      "let me resize and move elements myself",
-      "edit the mockup by hand then build it",
-      "check the design on mobile and desktop",
-      "approve the ui before you implement it",
-      "lovable style visual editing"
     ]
   },
-  "triggersDigest": "b00be40af04a07aec545fb55cd23ca3fce77d0613ca392a3177bbc2f0238fc9c"
+  "triggersDigest": "b28ec26b7b2a460ced87a260886f942ef620bf9e093e3ab49a7d53b3f03956df"
 }

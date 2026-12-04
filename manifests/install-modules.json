@@ -655,7 +655,13 @@
         "skills/brand-discovery",
         "skills/competitive-platform-analysis",
         "skills/competitive-report-structure",
-        "skills/marketing-campaign"
+        "skills/marketing-campaign",
+        "skills/ad-creative-testing",
+        "skills/customer-voice-mining",
+        "skills/programmatic-seo",
+        "skills/seo-content-brief",
+        "skills/ugc-creator-brief",
+        "skills/ugc-video-scripts"
       ],
       "targets": [
         "claude",
