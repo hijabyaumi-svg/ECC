@@ -519,7 +519,13 @@
     "!**/.pytest_cache/**",
     "skills/conventional-commit-review/",
     "skills/brownfield-retrospective/",
-    "skills/agent-runtime-gateway-smoke-test/"
+    "skills/agent-runtime-gateway-smoke-test/",
+    "skills/ad-creative-testing/",
+    "skills/customer-voice-mining/",
+    "skills/programmatic-seo/",
+    "skills/seo-content-brief/",
+    "skills/ugc-creator-brief/",
+    "skills/ugc-video-scripts/"
   ],
   "bin": {
     "ecc": "scripts/ecc.js",

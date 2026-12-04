@@ -9,6 +9,7 @@ model:
   fallback:
     - claude-sonnet-4-6
 skills:
+  - ad-creative-testing
   - agent-architecture-audit
   - agent-eval
   - agent-harness-construction
@@ -33,6 +34,7 @@ skills:
   - carrier-relationship-management
   - change-impact
   - ck
+  - customer-voice-mining
   - devfleet
   - click-path-audit
   - clickhouse-io
@@ -130,6 +132,10 @@ skills:
   - plankton-code-quality
   - platform-factory
   - plan-canvas
+  - programmatic-seo
+  - seo-content-brief
+  - ugc-creator-brief
+  - ugc-video-scripts
   - ui-canvas
   - plan-orchestrate
   - postgres-patterns
